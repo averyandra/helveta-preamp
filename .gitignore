@@ -1,0 +1,17 @@
+# KiCad temporary & local state files
+*.kicad_prl
+*-backups/
+*.bak
+*.bck
+*.lck
+*.~lock.*
+fp-info-cache
+
+# Archive & large 3D exports
+*.zip
+*.step
+*.stp
+*.wrl
+
+# Local history
+.history/
